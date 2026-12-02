@@ -54,4 +54,4 @@ The benchmark uses a small authored corpus and a controlled clause grammar. PDF 
 
 An optional OpenAI adapter uses the same verifier. It requires explicit enablement, an API key and a model. [Optional adapter setup](docs/architecture.md#optional-generator)
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Proposed MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Proposed MIT license](docs/proposed-mit.md)

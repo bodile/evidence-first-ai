@@ -6,4 +6,4 @@ Keep changes scoped to the review demo. If a change affects the schema or the ve
 
 When adding or changing fixtures, author the sources from scratch and record their provenance. Preserve template families within one data split. Freeze the corpus and gold annotations before tuning. For an annotation correction, record the old and new labels, the source basis and both measurement results. Preserve the earlier revision in Git.
 
-The MIT license is proposed pending the project owner's approval before publication. [License text](LICENSE)
+The MIT license is proposed pending the project owner's approval before publication. [License text](docs/proposed-mit.md)
