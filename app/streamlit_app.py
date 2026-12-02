@@ -1,4 +1,3 @@
-import os
 from datetime import date
 
 import httpx
@@ -40,7 +39,7 @@ MESSAGES = {
     Reason.UNAVAILABLE: "The optional generator is unavailable.",
     Reason.UNSUPPORTED: "Choose a notice period, renewal date or monthly fee question.",
 }
-API_URL = os.getenv("EVIDENCE_API_URL", "http://127.0.0.1:8000")
+API_URL = "http://127.0.0.1:8000"
 
 
 def request(method: str, path: str, payload: dict | None = None) -> bytes:
@@ -132,10 +131,11 @@ def main() -> None:
         try:
             result = ReviewResponse.model_validate_json(request("POST", path, payload))
             st.session_state["review"] = result
+            st.session_state["review_mode"] = mode
         except (httpx.HTTPError, ValueError):
             st.error("Review failed. Check that the local API is running.")
     review = st.session_state.get("review")
-    if review is None:
+    if review is None or st.session_state.get("review_mode") != mode:
         return
     active_field = review.results[0].field if len(review.results) == 1 else None
     if (review.context.bundle_id, review.context.scope, review.context.as_of, active_field) != (

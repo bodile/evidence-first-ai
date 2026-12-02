@@ -9,6 +9,7 @@ from dataclasses import asdict
 from importlib.metadata import version
 from pathlib import Path
 from time import perf_counter
+from uuid import uuid4
 
 from .config import ROOT, SETTINGS
 from .evaluate import load_gold, summarize, task_result
@@ -29,6 +30,26 @@ def write_json(path: Path, data: object) -> None:
             staging.replace(path)
         finally:
             staging.unlink(missing_ok=True)
+
+
+def publish_data(index: Index, output: Path, tasks: list[dict]) -> dict[str, str]:
+    filenames = {
+        "index": "index.sqlite",
+        "task_results": "task-results.json",
+        "demo_cases": "demo-cases.json",
+    }
+    destination = output / "runs" / uuid4().hex
+    destination.parent.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output, prefix=".staging-") as directory:
+        staging = Path(directory) / "data"
+        staging.mkdir()
+        index.persist(staging / filenames["index"])
+        write_json(staging / filenames["task_results"], tasks)
+        write_json(staging / filenames["demo_cases"], [row for row in tasks if row["id"] in EXAMPLES])
+        staging.replace(destination)
+    return {
+        key: (destination / filename).relative_to(output).as_posix() for key, filename in filenames.items()
+    }
 
 
 def checks_for(tables: dict, rows: list[dict], elapsed: float, split: str) -> dict[str, bool]:
@@ -67,7 +88,6 @@ def run(output: Path, split: str) -> int:
     }
     index = Index(corpus)
     try:
-        index.persist(output / "index.sqlite")
         reviewer = Reviewer(index)
         tasks = [
             task_result(index, reviewer, task) for task in gold if split == "all" or task.split == split
@@ -85,6 +105,7 @@ def run(output: Path, split: str) -> int:
                 ).encode()
             )
         }
+        artifact_paths = publish_data(index, output, tasks)
         total = perf_counter() - start
         # The development command can run before the locked evaluation is opened.
         checks = (
@@ -109,9 +130,8 @@ def run(output: Path, split: str) -> int:
                 "elapsed_seconds": total,
             },
             "metrics": tables,
+            "artifacts": artifact_paths,
         }
-        write_json(output / "task-results.json", tasks)
-        write_json(output / "demo-cases.json", [row for row in tasks if row["id"] in EXAMPLES])
         summary_path = output / "run-summary.json"
         write_json(summary_path, summary)
     finally:
