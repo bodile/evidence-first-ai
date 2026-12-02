@@ -5,5 +5,7 @@
   "development_bundles": 6,
   "evaluation_bundles": 6,
   "manifest.json": "405209cf7cf236edc71e263e1e297f4e48c6353946f978adeea66232263e0d07",
-  "gold.jsonl": "ee75c956bbc1667588c2fc3f7abb52946a68fe3b9f610361e2820b3635f3abb3"
+  "gold.jsonl": "14ca20132df7698a2964ab15a0a6d7ae7f6e4adc0ba3205c63dbca2ba50a3bb3",
+  "annotation_revision": 2,
+  "previous_gold_sha256": "ee75c956bbc1667588c2fc3f7abb52946a68fe3b9f610361e2820b3635f3abb3"
 }
