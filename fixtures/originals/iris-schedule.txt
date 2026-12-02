@@ -1,0 +1,9 @@
+Glass Loft I | Service schedule
+A quilted cover protects the glass frames.
+AGREEMENT TERMS
+R01. From 2030-01-01, Plover Glass Loft's primary service renews on 2032-04-13.
+F01. From 2030-01-01, Plover Glass Loft's primary recurring charge is EUR 370.00.
+END TERMS
+<!-- pagebreak -->
+Glass Loft I | Intake record
+A blank check field is reserved for handover.

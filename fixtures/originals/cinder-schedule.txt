@@ -1,0 +1,9 @@
+Arc Dispatch C | Service schedule
+A spare seal travels with the outgoing crate.
+AGREEMENT TERMS
+R01. From 2030-01-01, Brindle Arc Co's primary service renews on 2031-04-20.
+F01. From 2030-01-01, Brindle Arc Co's primary recurring charge is EUR 210.50.
+END TERMS
+<!-- pagebreak -->
+Arc Dispatch C | Intake record
+A blank check field is reserved for handover.

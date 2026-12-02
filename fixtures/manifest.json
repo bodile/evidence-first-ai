@@ -1,0 +1,488 @@
+{
+  "schema": 1,
+  "origin": "Original fictional prose and synthetic parties authored for this project",
+  "rights": "Project fixture material. Proposed MIT terms subject to owner approval before publication.",
+  "source_rights": "No third-party source material. PDF files are deterministic derivatives of included originals.",
+  "bundles": [
+    {
+      "id": "amber",
+      "title": "Studio Workshop A",
+      "entity": "Vellum Kite Works",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "workshop",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/amber-agreement.md",
+          "sha256": "876c96d9560c4b00445a7a522d2107dae8eb53372577dafcae4b618623768388",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/amber-schedule.pdf",
+          "sha256": "6fd7045732f7c56b8d4586c9277992129b62bcb9205fc6aa61303f45a85ca09b",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/amber-schedule.txt",
+          "source_sha256": "aab9bc70bd1751951d8c82ed8e167d612306201ec522de8f51634212029e2e10"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/amber-amendment.md",
+          "sha256": "2ba2810436b6037fe900b13e9a5c41206c56b767dbff27f7d687201e40e1f694",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "birch",
+      "title": "Relay Lane B",
+      "entity": "Ternlamp Relay",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "workshop",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/birch-agreement.md",
+          "sha256": "9be8d5f4eeece76d2be1ff3192be48f874e9e1f6aa68c1d750afae6a8b16fe91",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/birch-schedule.pdf",
+          "sha256": "094d2367f012acd5144a373be14de5bef2ca444d686ac30dc101037395c81deb",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/birch-schedule.txt",
+          "source_sha256": "712845b4a1b1fb81bda583c826db57729f4169900f410a8cf8a355ce33ef47db"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/birch-amendment.md",
+          "sha256": "9e39688e28ea2ef5993d6d4a7b33e23f5d78e84628ff1750f695394473189dd9",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "cinder",
+      "title": "Arc Dispatch C",
+      "entity": "Brindle Arc Co",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "dispatch",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/cinder-agreement.md",
+          "sha256": "3832243e1e6e0568f8f1e069f657297e66dc6b0a9b1c8d0bc592c905d6d261c4",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/cinder-schedule.pdf",
+          "sha256": "6004364140d453f0c11e974e249015c99f980033843b3ff605c9d51b1b641c61",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/cinder-schedule.txt",
+          "source_sha256": "36750e9a6f7fae7b6b3f67e2f08cb1273afc29919462ba619c1dcfe6530a8de8"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/cinder-amendment.md",
+          "sha256": "cfdc5e6c82570f4b260e2de4067c4bf0f68b013fda176c74769f9e61f3a49ff3",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "dune",
+      "title": "Prism Depot D",
+      "entity": "Oxel Prism Guild",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "dispatch",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/dune-agreement.md",
+          "sha256": "2aac33f0f7d11cd9cb93514b36a3e49dc657eb896b76f18d8d07f7c106c4d1c8",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/dune-schedule.pdf",
+          "sha256": "e338977d4e8181130eb97b63756d60c3be3def82d6fc633c1a3d3dd10b2ba4bd",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/dune-schedule.txt",
+          "source_sha256": "e7607b3364fb7355c1b099c3c530a182058a4bdf1d282ad02a749a919760d75e"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/dune-amendment.md",
+          "sha256": "bda0bfdededa7b913f411389772ccf649b431b2a8f4f9781e4f773e631c9dfcc",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "elm",
+      "title": "Vireo Room E",
+      "entity": "Copper Vireo Lab",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "lab",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/elm-agreement.md",
+          "sha256": "bb9e45b76c4071bae1930c196e7f16a0384f09863974843739f223e8c3be36ed",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/elm-schedule.pdf",
+          "sha256": "3f6840b25688d0628eb60e7b98e270a20b4eef57db8bd77455aa71756f2ee0a7",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/elm-schedule.txt",
+          "source_sha256": "d8b82f40062ca739021bcd5dc119817be3ea7bc96623e60ccfbaac54e564c8b7"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/elm-amendment.md",
+          "sha256": "616036ab11b0d9b17b848c3f3ac20ed6c639bacee8782db9b69ed780972c8ac9",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "flint",
+      "title": "Quill Bench F",
+      "entity": "Lumen Quill Yard",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "lab",
+      "split": "dev",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/flint-agreement.md",
+          "sha256": "32a8b9a8f3ac404de75d7d39ba65b74f8d77f7a1e89c1c763c6feca195b45b0e",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/flint-schedule.pdf",
+          "sha256": "c952cf33bcf986ce59d590fbe20220f144c17ccad8a69d03b852f3cb8c57e11b",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/flint-schedule.txt",
+          "source_sha256": "ff60e968db8acb807887c562b9e5c8b9721a81c2eddcac8ce76b64337b45c6ef"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/flint-amendment.md",
+          "sha256": "47d218dee5ea421022ca0b41e550707682a7f771be49b2d1b448ce63504568d0",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "gleam",
+      "title": "Fathom Bay G",
+      "entity": "Sable Fathom Bay",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "bay",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/gleam-agreement.md",
+          "sha256": "cf8f35f4b11997f9c26f03f5f753abd83bf79ade965c6ed3677f3a502428031e",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/gleam-schedule.pdf",
+          "sha256": "6a645574c4b928d35afa8386c37f634035746377e4db012201cf770884a8f2b2",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/gleam-schedule.txt",
+          "source_sha256": "b2e7eb3f91dff4019f1bcf992c2e27717a6a225f3b0e8584791e6481b2136e9d"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/gleam-amendment.md",
+          "sha256": "9be582e10e41806d19bba808f556c794cb302a8fd85a4b5dda3ba0d546c255ef",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "hollow",
+      "title": "Beacon Shelf H",
+      "entity": "Ravel Beacon Crew",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "bay",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/hollow-agreement.md",
+          "sha256": "2035d45d480893abc3a356fb152a30ef8d0cc8a63454863e935f80f93710c923",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/hollow-schedule.pdf",
+          "sha256": "c364a7fb132ed5d4323a4ebf7397d62a5ddaa9a702d3701a255b7c6e9f129737",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/hollow-schedule.txt",
+          "source_sha256": "15ac80ed60d9ead0ac1d5d27d2c15c0589ab4e69d7e2f7401d60aa78b8648ab4"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/hollow-amendment.md",
+          "sha256": "0a6dc90a61b532684f11d53b997be98caf5a4480ba93ea9c5163b8f7e05e38a2",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "title": "Glass Loft I",
+      "entity": "Plover Glass Loft",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "loft",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/iris-agreement.md",
+          "sha256": "4c9ba0163fbe408085e953423c8aeb366bef21cd05eb0957604c62a2c7ddfdfb",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/iris-schedule.pdf",
+          "sha256": "a0dc5a521503190b7bbe7feacd96866c3e1372c0fed86828d0e9c0219f4b20fb",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/iris-schedule.txt",
+          "source_sha256": "52f3d8daa3154b83e003038c5aaeac62a616612815dab8ce6be99e5dd84db597"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/iris-amendment.md",
+          "sha256": "e4de06411425e4478a3d3ac9958610f85c90abb4a7a0da6ecaa5d1444a7a0229",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "juniper",
+      "title": "Spindle Room J",
+      "entity": "Dapple Spindle Room",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "loft",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/juniper-agreement.md",
+          "sha256": "1d82730728d91ca9ac79dbc29fcfb393affe7379262e9421f62b21e0cddc40ca",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/juniper-schedule.pdf",
+          "sha256": "1a7beefb204978d79dd9e85eef5bdb1e780867b6b43698e22e5dedd9863a1d10",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/juniper-schedule.txt",
+          "source_sha256": "7eb4d5c987eec551ea6f30093632410537641e5e364182d361997fa66848e00a"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/juniper-amendment.md",
+          "sha256": "cb78c1d17877f13fb156a4021371756082a2d191a5c88a8b8ba5ee56395de798",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "kelp",
+      "title": "Wren Dock K",
+      "entity": "Mica Wren Dock",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "dock",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/kelp-agreement.md",
+          "sha256": "b02810e03d6c824ac8b18397054a433fff9a93a842c0b7d0d7f14d3a2c23a69f",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/kelp-schedule.pdf",
+          "sha256": "358e4dc326d9f1c10c78078b8d28812eaefa67c1b73fc3697bff679b046d2043",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/kelp-schedule.txt",
+          "source_sha256": "d34603c2b5e288935c642e3d961eacad0e60037e5d891e9b5361b443dcf6160f"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/kelp-amendment.md",
+          "sha256": "1a30b262cbdbd80ea807dda105133eb131844eb89949e370b19785ec4fe824a5",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    },
+    {
+      "id": "lichen",
+      "title": "Finch Table L",
+      "entity": "Nacre Finch Table",
+      "scopes": [
+        "primary",
+        "trial",
+        "pilot"
+      ],
+      "template_family": "dock",
+      "split": "eval",
+      "documents": [
+        {
+          "key": "agreement",
+          "format": "md",
+          "path": "originals/lichen-agreement.md",
+          "sha256": "23a02408fee4d97f3aed3da17aeaaf939653de97dd4b9a8193f0286dca746b93",
+          "kind": "agreement",
+          "page_count": 2
+        },
+        {
+          "key": "schedule",
+          "format": "pdf",
+          "path": "pdfs/lichen-schedule.pdf",
+          "sha256": "13b635bf8a39d11bd0f07087d5719c6dbfc27fcb281038fd5e4310c74d6cd9b6",
+          "kind": "schedule",
+          "page_count": 2,
+          "source": "originals/lichen-schedule.txt",
+          "source_sha256": "a762ed7b4447a1593633560a35db164c42c49eb5dc1e822bf4cc98c923b3b930"
+        },
+        {
+          "key": "amendment",
+          "format": "md",
+          "path": "originals/lichen-amendment.md",
+          "sha256": "6c0e763fa9c9921737dc1cae516c41dfd79843c41559b30f7a41a9179d1b7827",
+          "kind": "amendment",
+          "page_count": 1
+        }
+      ]
+    }
+  ]
+}

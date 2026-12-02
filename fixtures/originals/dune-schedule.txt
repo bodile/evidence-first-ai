@@ -1,0 +1,9 @@
+Prism Depot D | Service schedule
+A spare seal travels with the outgoing crate.
+AGREEMENT TERMS
+R01. From 2030-01-01, Oxel Prism Guild's primary service renews on 2031-06-05.
+F01. From 2030-01-01, Oxel Prism Guild's primary recurring charge is USD 312.00.
+END TERMS
+<!-- pagebreak -->
+Prism Depot D | Intake record
+A blank check field is reserved for handover.

@@ -1,0 +1,9 @@
+Spindle Room J | Service schedule
+A quilted cover protects the glass frames.
+AGREEMENT TERMS
+R01. From 2030-01-01, Dapple Spindle Room's primary service renews on 2032-07-30.
+F01. From 2030-01-01, Dapple Spindle Room's primary recurring charge is USD 177.30.
+END TERMS
+<!-- pagebreak -->
+Spindle Room J | Intake record
+A blank check field is reserved for handover.
